@@ -17,3 +17,5 @@ Run `bash tests/check_fee.sh` from this folder.
 The starting version does not follow the price rule yet. Read `handoff/ISSUE.md`.
 
 This is a practice project with fictional data. It is not connected to a real payment system.
+
+Examples: 1 seat costs 120, 2 seats cost 220, 3 seats cost 320.
